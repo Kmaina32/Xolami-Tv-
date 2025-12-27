@@ -1,0 +1,9 @@
+
+{
+  "name": "Xolami Tv",
+  "description": "A high-performance IPTV streaming application branded as Xolami Tv, powered by Hani with AI recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
